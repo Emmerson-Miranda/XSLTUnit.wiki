@@ -1,9 +1,5 @@
 Welcome to the XSLTUnit wiki!
 
-**Structure proposed to a XSLTUnit project**
-
-By default all the files (XSLT, XSD and XMLs) will be under *src/main/resources* folder and can be organized in folders as you need.
-
 ## How to work with XSLTUnit
 
 1. Create the project with XSLTUnit maven archetype.
@@ -14,6 +10,9 @@ By default all the files (XSLT, XSD and XMLs) will be under *src/main/resources*
 6. If the results of run your XSLT are OK you will get a "BUILD SUCCESS", if not you will get an error.
 7. Analize the results inspecting the *xslt-junit-results.xml* file.
 
+**Structure proposed to a XSLTUnit project**
+
+By default all the files (XSLT, XSD and XMLs) will be under *src/main/resources* folder and can be organized in folders as you need.
 
 ## Download and Install
 
