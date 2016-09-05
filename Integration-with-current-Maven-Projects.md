@@ -1,8 +1,8 @@
 Follow next steps:
 
 * Open your pom.xml and:
-* * Configure the root/base folder when the tool starts to search the resources.
-* * Add the xsltunit build extension.
+** Configure the root/base folder when the tool starts to search the resources.
+** Add the xsltunit build extension.
 * Create the file xsltunit-definition.xml inside folder src/main/resources.
 
 ```xml
