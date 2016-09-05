@@ -1,6 +1,6 @@
 The file *src/main/resources/xsltunit-definition.xml* store the association between XSLT, XSD and XML files and the root element is *xsltunit* and it can contains severals suites.
 
-![Structure example](../images/xsd_root.png)
+![Structure example](../../images/xsd_root.png)
 
 Each *suite* have a "key"(showed in JUnit report) a "description" and can store multiple tests.
 
