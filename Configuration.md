@@ -4,7 +4,7 @@ The file *src/main/resources/xsltunit-definition.xml* store the association betw
 
 Each *suite* have a "key"(showed in JUnit report) a "description" and can store multiple tests.
 
-![Structure example](./images/xsd_suite.png)
+![Structure example](https://github.com/Emmerson-Miranda/XSLTUnit/blob/master/images/xsd_suite.png)
 
 Each *test* have a "key"(showed in JUnit report) a "description" and other properties like:
 
@@ -12,7 +12,7 @@ Each *test* have a "key"(showed in JUnit report) a "description" and other prope
 * xsd - path to a concrete XSD or set of XSDs (support Ant file selector expression) to be used to validate the output of XSLT file.
 * xml - XML sources to be used by the XSLT file (support Ant file selector expression)
 
-![Structure example](./images/xsd_test.png)
+![Structure example](https://github.com/Emmerson-Miranda/XSLTUnit/blob/master/images/xsd_test.png)
 
 Example:
 ```xml
