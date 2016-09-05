@@ -1,1 +1,16 @@
-I do apologize is under construction.
+Edit the file xsltunit-definition.xml inside folder src/main/resources.
+
+Use the properties _json-sources_ and _json-xml-root_ inside test element. 
+
+**Note:** If use _json-sources_ the system ignores xml-sources.
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<xsltunit version="1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/Emmerson-Miranda/XSLTUnit/master/xsltunit-definition-1.0.0.xsd">
+
+	<suite key="test-suite-1" description="Fist suite">
+		<test key="t01-first.xslt" xslt="xslt/mozilla/first.xslt" xsd="xsd/mozilla/f*.xsd" json-sources="json/**/f*.json"  description="Test one" json-xml-root="jsonObject"/>
+	</suite>
+
+</xsltunit>
+```
