@@ -19,3 +19,5 @@ Use the properties _json-sources_ and _json-xml-root_ inside test element.
 
 </xsltunit>
 ```
+# How it works
+The system generate a new XML file for each json file that match with the expression in the property _json-sources_ and use that XMLfile to transform with the XSLT and finally validate against the XSD.
